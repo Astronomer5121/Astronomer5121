@@ -2,7 +2,7 @@
 - 👀 I’m interested in science and space
 - 🌱 I’m currently learning HTML and Javascript
 - 💞️ I’m looking to collaborate on nothing, I work alone
-- 📫 How to reach me: you dont
+- 📫 How to reach me: Discord is @astronomer5121
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: you probably didnt read the rest
 
